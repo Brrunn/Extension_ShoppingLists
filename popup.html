@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Panier Archi</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h3>Mon Panier</h3>
+  <div id="items"></div>
+
+  <div class="actions">
+    <button id="exportBtn">Exporter en Excel</button>
+    <button id="clearBtn" class="secondary">Vider</button>
+    <button id="openOptions" class="secondary">Options</button>
+  </div>
+
+  <!-- SheetJS pour export (doit exister dans libs/) -->
+  <script src="extension/libs/xlsx.full.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
